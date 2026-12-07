@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SceneCue",
+  "type": "object",
+  "required": ["book_id", "chapter", "anchor", "kind", "now", "axes", "combat"],
+  "properties": {
+    "book_id": { "type": "string" },
+    "chapter": { "type": "integer" },
+    "anchor": { "type": "string", "description": "epub CFI or paragraph id where the cue fires" },
+    "kind": { "enum": ["chapter_start", "mood_shift"] },
+    "now": { "type": "string", "description": "mood label from text up to this point only" },
+    "trajectory": { "type": "string", "description": "from lookahead; never used as the mood" },
+    "axes": {
+      "type": "object",
+      "properties": {
+        "intensity": { "type": "number" },
+        "darkness": { "type": "number" },
+        "resolved": { "type": "number" },
+        "swagger": { "type": "number" },
+        "goofy": { "type": "number" }
+      }
+    },
+    "combat": { "enum": ["brawl", "massacre", "tactical", "none"] },
+    "peak": { "type": "boolean" },
+    "spoiler_sensitive": { "type": "boolean" },
+    "reserved_track": { "type": ["string", "null"], "description": "spotify_id held for this cue" },
+    "pinned_track": { "type": ["string", "null"], "description": "user pin, always wins" }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_note": "Audio tagging ('heard'). CLAP scores each captured clip against text prompts. An axis's raw score is mean similarity to its 'pos' prompts minus mean similarity to its 'neg' prompts. Raw scores are mapped to 0-10 by calibrating against the whole library (median -> 5, spread -> target_sd), using the fallback center/scale until enough songs are heard.",
+  "model": "laion/larger_clap_general",
+  "capture": {
+    "points": [0.15, 0.5, 0.7],
+    "clip_seconds": 20,
+    "window_seconds": 10,
+    "settle_seconds": 1.2,
+    "min_rms": 0.002
+  },
+  "calibration": {
+    "min_songs": 60,
+    "target_sd": 2.0,
+    "fallback_center": 0.0,
+    "fallback_scale": 15.0
+  },
+  "prompts": {
+    "intensity": {
+      "pos": ["intense, energetic, loud and powerful music", "aggressive, fast, epic battle music"],
+      "neg": ["calm, soft, quiet and gentle music", "slow, relaxing ambient music"]
+    },
+    "darkness": {
+      "pos": ["dark, ominous and menacing music", "grim, sinister, threatening music"],
+      "neg": ["bright, happy and cheerful music", "warm, light, sunny music"]
+    },
+    "resolved": {
+      "pos": ["resolved, settled, triumphant music that feels complete", "stable, peaceful, content music"],
+      "neg": ["eerie, unresolved, suspenseful music", "tense, uncertain and mysterious music"]
+    },
+    "swagger": {
+      "pos": ["cocky, confident, swaggering music", "smug, stylish, cool groove"],
+      "neg": ["timid, fragile and vulnerable music", "humble, delicate music"]
+    },
+    "goofy": {
+      "pos": ["goofy, silly, cartoonish comedy music", "playful, whimsical, bouncy cartoon music"],
+      "neg": ["serious, solemn music", "dramatic, earnest music"]
+    }
+  },
+  "vocals": {
+    "pos": ["music with singing vocals", "a song with a lead singer"],
+    "neg": ["instrumental music with no vocals", "an instrumental soundtrack piece"]
+  }
+}

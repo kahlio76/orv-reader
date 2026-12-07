@@ -6,3 +6,5 @@ build/chapters.json
 state/
 __pycache__/
 .DS_Store
+.venv-audio/
+soundtrack/capture/spotify-tap

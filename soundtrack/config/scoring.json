@@ -1,0 +1,87 @@
+{
+  "axes": ["intensity", "darkness", "resolved", "swagger", "goofy"],
+  "axis_weights": {
+    "intensity": 1.0,
+    "darkness": 1.0,
+    "resolved": 1.5,
+    "swagger": 1.0,
+    "goofy": 1.0
+  },
+  "base": {
+    "_note": "base = 10 - weighted RMS axis distance. When the track is MORE resolved than the scene, the resolved weight gets this extra on top, so a settled song over an open scene hurts a lot.",
+    "resolved_overshoot_extra_weight": 2.0
+  },
+  "modifiers": {
+    "library_bonus": 0.5,
+    "library_bonus_peak": 0.15,
+    "recent_play_bonus": 0.25,
+    "boss_bump_brawl": 0.3,
+    "story_baggage": -1.5,
+    "out_of_world": -2.0,
+    "repeat_penalty_start": -1.0,
+    "repeat_penalty_fade_chapters": 50,
+    "lyrics_contradiction": -3.0
+  },
+  "recent_play_min": 3,
+  "baggage_skip_threshold": 2,
+  "confidence": {
+    "order": ["user", "heard", "crowd", "guessed"],
+    "guessed_can_beat_evidence": false
+  },
+  "min_score": 7.5,
+  "reservation": {
+    "_note": "Peak cues claim their best tracks; a claimed track is held back from earlier cues up to this many chapters before the peak.",
+    "window_chapters": 60,
+    "top_k_per_peak": 5
+  },
+  "lyrics": {
+    "_note": "Narrow check only. A lyric theme is blocked only when the scene's mood label contains one of its listed words. Feel decides matching, not lyrics.",
+    "contradictions": {
+      "party": ["funeral", "grief", "mourning", "death", "dying", "grave"],
+      "celebration": ["funeral", "grief", "mourning", "death", "dying", "grave"],
+      "club": ["funeral", "grief", "mourning", "death", "dying", "grave"],
+      "comedy": ["funeral", "grief", "mourning"]
+    }
+  },
+  "books": {
+    "orv": {
+      "title": "Omniscient Reader's Viewpoint",
+      "source_works": ["omniscient reader", "orv"],
+      "out_of_world_styles": ["hip hop", "rap", "trap", "drill", "edm", "dubstep", "country", "reggaeton"]
+    },
+    "solo-leveling": {
+      "title": "Solo Leveling",
+      "source_works": ["solo leveling"],
+      "out_of_world_styles": ["hip hop", "rap", "trap", "drill", "edm", "dubstep", "country", "reggaeton"]
+    }
+  },
+  "feedback": {
+    "wrong_vibe_step": 1.5,
+    "correction_presets": {
+      "chill":      {"intensity": 2, "darkness": 3, "resolved": 7, "swagger": 3, "goofy": 1},
+      "menacing":   {"intensity": 7, "darkness": 8, "resolved": 4, "swagger": 4, "goofy": 0},
+      "eerie":      {"intensity": 4, "darkness": 7, "resolved": 1, "swagger": 0, "goofy": 0},
+      "triumphant": {"intensity": 8, "darkness": 2, "resolved": 9, "swagger": 6, "goofy": 0},
+      "sad":        {"intensity": 3, "darkness": 6, "resolved": 5, "swagger": 0, "goofy": 0},
+      "swagger":    {"intensity": 6, "darkness": 4, "resolved": 6, "swagger": 9, "goofy": 1},
+      "goofy":      {"intensity": 5, "darkness": 1, "resolved": 6, "swagger": 2, "goofy": 9},
+      "boss fight": {"intensity": 9, "darkness": 6, "resolved": 4, "swagger": 4, "goofy": 0}
+    }
+  },
+  "precache": {
+    "ahead_chapters": 3,
+    "model_cues": "haiku",
+    "model_mood": "sonnet",
+    "context_paragraphs_prev_chapter": 25,
+    "max_mood_shifts_per_chapter": 3,
+    "propose_outside_for": "peak",
+    "outside_candidates_per_cue": 3
+  },
+  "settings_defaults": {
+    "commentary_mode": true,
+    "spoiler_safe_cards": true,
+    "soundtrack_on": true,
+    "autoplay": true,
+    "loop_song": true
+  }
+}

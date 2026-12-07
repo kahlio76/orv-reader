@@ -1,0 +1,6 @@
+{
+  "_note": "Pins the user already gave. Seeded into state/soundtrack/pins.json on first run. Key: <book>:<chapter index>:<anchor>. ORV chapter index 320 is ch. 321, 'Ep. 61 - Gigantomachia, I'.",
+  "pins": {
+    "orv:320:p0": {"spotify_id": "4MQTGzbshha9sVlI0DJeK1", "name": "Prajnaparamitopadesa to Quell Seven Calamities", "artists": ["HOYO-MiX"]}
+  }
+}

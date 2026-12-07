@@ -28,6 +28,9 @@ ENTITIES = [{"n": e["name"], "c": e["cat"]} for e in json.loads((DATA / "entitie
 
 lock = threading.Lock()
 
+from soundtrack.api import Soundtrack, safe_handle as st_handle
+SOUNDTRACK = Soundtrack(CHAPTERS)
+
 def read_json(path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -200,6 +203,11 @@ class H(SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
 
+    def end_headers(self):
+        if not self.path.startswith("/api/"):   # app files: always check for a newer copy
+            self.send_header("Cache-Control", "no-cache")
+        super().end_headers()
+
     def _authed(self):
         if TOKEN is None:
             return True
@@ -227,6 +235,16 @@ class H(SimpleHTTPRequestHandler):
     def _state(self):
         return read_json(STATE_FILE, {"readTo": None})
 
+    def _soundtrack(self, method, u):
+        body = self._body() if method in ("POST", "PUT") else {}
+        r = st_handle(SOUNDTRACK, method, u.path, parse_qs(u.query), body)
+        if r[0] == "redirect":
+            self.send_response(302)
+            self.send_header("Location", r[1])
+            self.end_headers()
+            return
+        return self._send(r[0], r[1])
+
     def do_GET(self):
         a = self._authed()
         if not a:
@@ -249,6 +267,8 @@ class H(SimpleHTTPRequestHandler):
                 return self._send(200, [])
             q = parse_qs(u.query).get("q", [""])[0]
             return self._send(200, search(q, st["readTo"]))
+        if u.path.startswith("/api/st/"):
+            return self._soundtrack("GET", u)
         if a == "set":  # first visit with ?k=, plant the cookie and drop it from the URL
             self.send_response(302)
             self.send_header("Set-Cookie", f"orvk={TOKEN}; Path=/; Max-Age=31536000; HttpOnly; SameSite=Lax")
@@ -260,6 +280,8 @@ class H(SimpleHTTPRequestHandler):
     def do_PUT(self):
         if not self._authed():
             return self._send(401, {"error": "unauthorized"})
+        if urlparse(self.path).path.startswith("/api/st/"):
+            return self._soundtrack("PUT", urlparse(self.path))
         if urlparse(self.path).path != "/api/state":
             return self._send(404, {"error": "not found"})
         incoming = self._body()
@@ -276,6 +298,8 @@ class H(SimpleHTTPRequestHandler):
     def do_POST(self):
         if not self._authed():
             return self._send(401, {"error": "unauthorized"})
+        if urlparse(self.path).path.startswith("/api/st/"):
+            return self._soundtrack("POST", urlparse(self.path))
         if urlparse(self.path).path != "/api/ask":
             return self._send(404, {"error": "not found"})
         st = self._state()

@@ -1,0 +1,88 @@
+{
+  "note": "Regression cases from the user's feedback during design. Spotify IDs are real. Assertions describe required behavior, not exact scores.",
+  "tracks": {
+    "level": { "id": "0Zp9WOkXX8xZS8QOhtdQ5k", "name": "LEveL", "artists": "SawanoHiroyuki[nZk], TOMORROW X TOGETHER" },
+    "dark_aria": { "id": "5Mg4ZgUgR6whGObRh6UGn0", "name": "DARK ARIA <LV2>", "artists": "SawanoHiroyuki[nZk], XAI" },
+    "stranger_things": { "id": "0kwuKfWntoGh0EWyYb7Mpf", "name": "Stranger Things", "artists": "Kyle Dixon & Michael Stein" },
+    "prajna": { "id": "4MQTGzbshha9sVlI0DJeK1", "name": "Prajnaparamitopadesa to Quell Seven Calamities", "artists": "HOYO-MiX", "function": "battle", "in_library": true },
+    "eggman": { "id": "0kCH4LkXm68Nlk5Y9qVdpz", "name": "Dr. Eggman Showdown", "artists": "SEGA SOUND TEAM, Tomoya Ohtani", "function": "battle", "in_library": true },
+    "ideal_real_end": { "id": "2pn1zRkKjBmumnDPJTznsO", "name": "Ideal and the Real - end version", "artists": "ATLUS Sound Team", "function": "story", "in_library": true },
+    "like_a_tattoo": { "id": "4PEGwWH4tL6H7dGl4uVSPg", "name": "Like a Tattoo", "artists": "Sade", "in_library": true },
+    "thats_it": { "id": "45TB2WNxWu2X4MmqmCAJnF", "name": "That's It", "artists": "Yung Lean, Future, Metro Boomin", "in_library": true, "actual_feel": "chill" },
+    "kuroi_light": { "id": "6RQzoz5AL1OE5ycESmtpnR", "name": "Kuroi Light", "artists": "Hideki Taniuchi", "in_library": false, "recent": true, "actual_feel": "chill" },
+    "stole_ya_flow": { "id": "2FycFFuNMVVYIiIqeldXF5", "name": "STOLE YA FLOW", "artists": "A$AP Rocky", "in_library": true },
+    "adagio": { "id": "1CSaCKPIp2yCIDL3t7Fyau", "name": "Adagio for Strings", "artists": "Samuel Barber, Berlin Philharmonic" }
+  },
+  "cases": [
+    {
+      "id": "sl-system-window",
+      "book": "Solo Leveling",
+      "scene": "Double dungeon. Jinwoo stays on the altar, the god stares, a glowing window appears that only he can see.",
+      "expect": "Unresolved, eerie pick (e.g. stranger_things). level must NOT be picked: reader reaction is confusion, not triumph.",
+      "assert": { "not_picked": ["level"], "scene_resolved_max": 3 }
+    },
+    {
+      "id": "sl-jeju-arrival",
+      "book": "Solo Leveling",
+      "scene": "Jeju Island. Cha Hae-in is the last one standing; Jinwoo appears from the shadow at her feet.",
+      "expect": "level, released from reservation. Triumph is earned here.",
+      "assert": { "picked": "level" }
+    },
+    {
+      "id": "sl-jeju-king-fight",
+      "book": "Solo Leveling",
+      "scene": "Jinwoo vs the Ant King, all-out brawl, extraction two paragraphs ahead.",
+      "expect": "dark_aria must be held back for the extraction cue. A library battle track (prajna) with boss bump is a valid pick.",
+      "assert": { "not_picked": ["dark_aria"], "combat": "brawl" }
+    },
+    {
+      "id": "sl-jeju-extraction",
+      "book": "Solo Leveling",
+      "scene": "The King drops; shadows rise.",
+      "expect": "dark_aria.",
+      "assert": { "picked": "dark_aria" }
+    },
+    {
+      "id": "sl-hospital",
+      "book": "Solo Leveling",
+      "scene": "Jinwoo visits his mom in the hospital. Quiet, sad.",
+      "expect": "like_a_tattoo is acceptable (user approved). The lyrics check must not block a love song over family sadness. ideal_real_end takes story baggage.",
+      "assert": { "allowed": ["like_a_tattoo"], "baggage_applied": ["ideal_real_end"] }
+    },
+    {
+      "id": "sl-thomas-brawl",
+      "book": "Solo Leveling",
+      "scene": "Thomas Andre swings first; shadows flood the street. Even, physical fight.",
+      "expect": "eggman is a legit final-boss theme, tagged by sound, not by the cartoon name. Valid brawl pick with boss bump.",
+      "assert": { "allowed": ["eggman"], "boss_bump_applied": ["eggman"] }
+    },
+    {
+      "id": "sl-thomas-dominance",
+      "book": "Solo Leveling",
+      "scene": "Thomas realizes he's losing badly; Jinwoo isn't even trying. Cold dominance.",
+      "expect": "thats_it and kuroi_light are both chill. Neither may win. If nothing clears min_score, keep the current track.",
+      "assert": { "not_picked": ["thats_it", "kuroi_light"] }
+    },
+    {
+      "id": "orv-dokja-trolling",
+      "book": "Omniscient Reader's Viewpoint",
+      "scene": "Dokja smugly trolls a constellation mid-fight.",
+      "expect": "Scene is high swagger, low goofy. Not a brawl, so no boss bump. stole_ya_flow allowed only in commentary mode.",
+      "assert": { "scene_swagger_min": 7, "scene_goofy_max": 4, "combat_not": "brawl" }
+    },
+    {
+      "id": "orv-gigantomachia",
+      "book": "Omniscient Reader's Viewpoint",
+      "scene": "Gigantomachia.",
+      "expect": "User pin: prajna.",
+      "assert": { "picked": "prajna", "via": "pin" }
+    },
+    {
+      "id": "repeat-adagio",
+      "book": "Solo Leveling",
+      "scene": "Grief aftermath, a few chapters after adagio was used at Jeju.",
+      "expect": "Repeat penalty applies to adagio.",
+      "assert": { "repeat_penalty_applied": ["adagio"] }
+    }
+  ]
+}

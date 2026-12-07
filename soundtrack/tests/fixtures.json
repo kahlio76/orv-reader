@@ -1,0 +1,580 @@
+{
+ "_note": "Tags here stand in for what the tagging pipeline produces from sound / listener data (confidence heard or crowd). Spotify IDs match scenarios.json. Extra tracks are prefixed test-.",
+ "tracks": [
+  {
+   "key": "level",
+   "spotify_id": "0Zp9WOkXX8xZS8QOhtdQ5k",
+   "name": "LEveL",
+   "artists": [
+    "SawanoHiroyuki[nZk]",
+    "TOMORROW X TOGETHER"
+   ],
+   "in_library": true,
+   "function": "other",
+   "source_work": "Solo Leveling",
+   "has_vocals": true,
+   "lyric_theme": "rising up",
+   "axes": {
+    "intensity": 9,
+    "darkness": 3,
+    "resolved": 9,
+    "swagger": 7,
+    "goofy": 0
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap",
+    "essentia"
+   ]
+  },
+  {
+   "key": "dark_aria",
+   "spotify_id": "5Mg4ZgUgR6whGObRh6UGn0",
+   "name": "DARK ARIA <LV2>",
+   "artists": [
+    "SawanoHiroyuki[nZk]",
+    "XAI"
+   ],
+   "in_library": true,
+   "function": "battle",
+   "source_work": "Solo Leveling",
+   "has_vocals": true,
+   "lyric_theme": "darkness rising",
+   "axes": {
+    "intensity": 9,
+    "darkness": 8,
+    "resolved": 5,
+    "swagger": 7,
+    "goofy": 0
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap",
+    "essentia"
+   ]
+  },
+  {
+   "key": "stranger_things",
+   "spotify_id": "0kwuKfWntoGh0EWyYb7Mpf",
+   "name": "Stranger Things",
+   "artists": [
+    "Kyle Dixon & Michael Stein"
+   ],
+   "in_library": false,
+   "recent_play_count": 0,
+   "function": "other",
+   "has_vocals": false,
+   "axes": {
+    "intensity": 4,
+    "darkness": 7,
+    "resolved": 1,
+    "swagger": 1,
+    "goofy": 0
+   },
+   "confidence": "crowd",
+   "sources": [
+    "lastfm"
+   ]
+  },
+  {
+   "key": "prajna",
+   "spotify_id": "4MQTGzbshha9sVlI0DJeK1",
+   "name": "Prajnaparamitopadesa to Quell Seven Calamities",
+   "artists": [
+    "HOYO-MiX"
+   ],
+   "in_library": true,
+   "function": "battle",
+   "source_work": "Genshin Impact",
+   "has_vocals": false,
+   "axes": {
+    "intensity": 9,
+    "darkness": 6,
+    "resolved": 4,
+    "swagger": 4,
+    "goofy": 0
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap",
+    "ost_search"
+   ]
+  },
+  {
+   "key": "eggman",
+   "spotify_id": "0kCH4LkXm68Nlk5Y9qVdpz",
+   "name": "Dr. Eggman Showdown",
+   "artists": [
+    "SEGA SOUND TEAM",
+    "Tomoya Ohtani"
+   ],
+   "in_library": true,
+   "function": "battle",
+   "source_work": "Sonic",
+   "has_vocals": false,
+   "axes": {
+    "intensity": 9,
+    "darkness": 6,
+    "resolved": 4,
+    "swagger": 5,
+    "goofy": 1
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap",
+    "ost_search"
+   ]
+  },
+  {
+   "key": "ideal_real_end",
+   "spotify_id": "2pn1zRkKjBmumnDPJTznsO",
+   "name": "Ideal and the Real - end version",
+   "artists": [
+    "ATLUS Sound Team"
+   ],
+   "in_library": true,
+   "function": "story",
+   "source_work": "Persona 5",
+   "has_vocals": false,
+   "axes": {
+    "intensity": 2,
+    "darkness": 6,
+    "resolved": 4,
+    "swagger": 0,
+    "goofy": 0
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap",
+    "ost_search"
+   ]
+  },
+  {
+   "key": "like_a_tattoo",
+   "spotify_id": "4PEGwWH4tL6H7dGl4uVSPg",
+   "name": "Like a Tattoo",
+   "artists": [
+    "Sade"
+   ],
+   "in_library": true,
+   "function": "other",
+   "has_vocals": true,
+   "lyric_theme": "love song",
+   "axes": {
+    "intensity": 2,
+    "darkness": 6,
+    "resolved": 4,
+    "swagger": 1,
+    "goofy": 0
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap",
+    "lastfm"
+   ]
+  },
+  {
+   "key": "thats_it",
+   "spotify_id": "45TB2WNxWu2X4MmqmCAJnF",
+   "name": "That's It",
+   "artists": [
+    "Yung Lean",
+    "Future",
+    "Metro Boomin"
+   ],
+   "in_library": true,
+   "function": "other",
+   "has_vocals": true,
+   "styles": [
+    "hip hop",
+    "trap"
+   ],
+   "axes": {
+    "intensity": 2,
+    "darkness": 3,
+    "resolved": 8,
+    "swagger": 4,
+    "goofy": 0
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap"
+   ]
+  },
+  {
+   "key": "kuroi_light",
+   "spotify_id": "6RQzoz5AL1OE5ycESmtpnR",
+   "name": "Kuroi Light",
+   "artists": [
+    "Hideki Taniuchi"
+   ],
+   "in_library": false,
+   "recent_play_count": 6,
+   "function": "other",
+   "source_work": "Death Note",
+   "has_vocals": false,
+   "axes": {
+    "intensity": 2,
+    "darkness": 4,
+    "resolved": 6,
+    "swagger": 2,
+    "goofy": 0
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap"
+   ]
+  },
+  {
+   "key": "stole_ya_flow",
+   "spotify_id": "2FycFFuNMVVYIiIqeldXF5",
+   "name": "STOLE YA FLOW",
+   "artists": [
+    "A$AP Rocky"
+   ],
+   "in_library": true,
+   "function": "other",
+   "has_vocals": true,
+   "lyric_theme": "bragging",
+   "styles": [
+    "hip hop",
+    "rap"
+   ],
+   "axes": {
+    "intensity": 7,
+    "darkness": 4,
+    "resolved": 7,
+    "swagger": 9,
+    "goofy": 1
+   },
+   "confidence": "crowd",
+   "sources": [
+    "lastfm"
+   ]
+  },
+  {
+   "key": "adagio",
+   "spotify_id": "1CSaCKPIp2yCIDL3t7Fyau",
+   "name": "Adagio for Strings",
+   "artists": [
+    "Samuel Barber",
+    "Berlin Philharmonic"
+   ],
+   "in_library": false,
+   "function": "other",
+   "has_vocals": false,
+   "axes": {
+    "intensity": 4,
+    "darkness": 8,
+    "resolved": 3,
+    "swagger": 0,
+    "goofy": 0
+   },
+   "confidence": "crowd",
+   "sources": [
+    "lastfm"
+   ]
+  },
+  {
+   "key": "party_anthem",
+   "spotify_id": "test-party-anthem",
+   "name": "test party anthem",
+   "artists": [
+    "test"
+   ],
+   "in_library": true,
+   "function": "other",
+   "has_vocals": true,
+   "lyric_theme": "party all night",
+   "axes": {
+    "intensity": 3,
+    "darkness": 7,
+    "resolved": 3,
+    "swagger": 1,
+    "goofy": 0
+   },
+   "confidence": "heard",
+   "sources": [
+    "essentia"
+   ]
+  },
+  {
+   "key": "smug_orchestral",
+   "spotify_id": "test-smug-orchestral",
+   "name": "test smug orchestral",
+   "artists": [
+    "test"
+   ],
+   "in_library": true,
+   "function": "other",
+   "has_vocals": false,
+   "axes": {
+    "intensity": 6,
+    "darkness": 4,
+    "resolved": 6,
+    "swagger": 7,
+    "goofy": 2
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap"
+   ]
+  }
+ ],
+ "guessed_variants": {
+  "_note": "How That's It and Kuroi Light were tagged before: guessed from their names as menacing. Used to prove guessed tags cannot beat evidence.",
+  "thats_it": {
+   "axes": {
+    "intensity": 7,
+    "darkness": 8,
+    "resolved": 5,
+    "swagger": 8,
+    "goofy": 0
+   },
+   "confidence": "guessed",
+   "sources": [
+    "llm_guess"
+   ]
+  },
+  "kuroi_light": {
+   "axes": {
+    "intensity": 6,
+    "darkness": 8,
+    "resolved": 5,
+    "swagger": 7,
+    "goofy": 0
+   },
+   "confidence": "guessed",
+   "sources": [
+    "llm_guess"
+   ]
+  },
+  "evidence_menace": {
+   "spotify_id": "test-cold-menace",
+   "name": "test cold menace",
+   "artists": [
+    "test"
+   ],
+   "in_library": false,
+   "function": "other",
+   "axes": {
+    "intensity": 4,
+    "darkness": 8,
+    "resolved": 6,
+    "swagger": 7,
+    "goofy": 0
+   },
+   "confidence": "heard",
+   "sources": [
+    "clap"
+   ]
+  }
+ },
+ "cues": {
+  "solo-leveling": [
+   {
+    "case": "sl-system-window",
+    "chapter": 2,
+    "anchor": "p40",
+    "kind": "mood_shift",
+    "now": "what the hell is this",
+    "trajectory": "a turn is coming",
+    "axes": {
+     "intensity": 6,
+     "darkness": 7,
+     "resolved": 1,
+     "swagger": 0,
+     "goofy": 0
+    },
+    "combat": "none",
+    "peak": true,
+    "spoiler_sensitive": true
+   },
+   {
+    "case": "sl-hospital",
+    "chapter": 10,
+    "anchor": "p0",
+    "kind": "chapter_start",
+    "now": "quiet, sad",
+    "axes": {
+     "intensity": 2,
+     "darkness": 6,
+     "resolved": 4,
+     "swagger": 0,
+     "goofy": 0
+    },
+    "combat": "none",
+    "peak": false
+   },
+   {
+    "case": "sl-funeral-lyrics",
+    "chapter": 50,
+    "anchor": "p0",
+    "kind": "chapter_start",
+    "now": "funeral, grief",
+    "axes": {
+     "intensity": 3,
+     "darkness": 7,
+     "resolved": 3,
+     "swagger": 0,
+     "goofy": 0
+    },
+    "combat": "none",
+    "peak": false
+   },
+   {
+    "case": "jeju-fallen",
+    "chapter": 108,
+    "anchor": "p12",
+    "kind": "mood_shift",
+    "now": "grief for the fallen",
+    "axes": {
+     "intensity": 4,
+     "darkness": 8,
+     "resolved": 3,
+     "swagger": 0,
+     "goofy": 0
+    },
+    "combat": "none",
+    "peak": false
+   },
+   {
+    "case": "sl-jeju-arrival",
+    "chapter": 110,
+    "anchor": "p30",
+    "kind": "mood_shift",
+    "now": "he's here",
+    "trajectory": "escalating",
+    "axes": {
+     "intensity": 9,
+     "darkness": 3,
+     "resolved": 9,
+     "swagger": 8,
+     "goofy": 0
+    },
+    "combat": "none",
+    "peak": true,
+    "spoiler_sensitive": true
+   },
+   {
+    "case": "sl-jeju-king-fight",
+    "chapter": 112,
+    "anchor": "p0",
+    "kind": "chapter_start",
+    "now": "all-out fight",
+    "trajectory": "escalating",
+    "axes": {
+     "intensity": 9,
+     "darkness": 7,
+     "resolved": 4,
+     "swagger": 7,
+     "goofy": 0
+    },
+    "combat": "brawl",
+    "peak": false
+   },
+   {
+    "case": "sl-jeju-extraction",
+    "chapter": 113,
+    "anchor": "p20",
+    "kind": "mood_shift",
+    "now": "arise",
+    "axes": {
+     "intensity": 9,
+     "darkness": 8,
+     "resolved": 5,
+     "swagger": 8,
+     "goofy": 0
+    },
+    "combat": "none",
+    "peak": true,
+    "spoiler_sensitive": true
+   },
+   {
+    "case": "repeat-adagio",
+    "chapter": 114,
+    "anchor": "p0",
+    "kind": "chapter_start",
+    "now": "grief aftermath",
+    "axes": {
+     "intensity": 3,
+     "darkness": 7,
+     "resolved": 4,
+     "swagger": 0,
+     "goofy": 0
+    },
+    "combat": "none",
+    "peak": false
+   },
+   {
+    "case": "sl-thomas-brawl",
+    "chapter": 150,
+    "anchor": "p0",
+    "kind": "chapter_start",
+    "now": "street fight",
+    "axes": {
+     "intensity": 9,
+     "darkness": 6,
+     "resolved": 4,
+     "swagger": 5,
+     "goofy": 1
+    },
+    "combat": "brawl",
+    "peak": false
+   },
+   {
+    "case": "sl-thomas-dominance",
+    "chapter": 151,
+    "anchor": "p18",
+    "kind": "mood_shift",
+    "now": "cold dominance",
+    "axes": {
+     "intensity": 5,
+     "darkness": 8,
+     "resolved": 6,
+     "swagger": 8,
+     "goofy": 0
+    },
+    "combat": "none",
+    "peak": false
+   }
+  ],
+  "orv": [
+   {
+    "case": "orv-dokja-trolling",
+    "chapter": 200,
+    "anchor": "p25",
+    "kind": "mood_shift",
+    "now": "smug, trolling",
+    "axes": {
+     "intensity": 6,
+     "darkness": 4,
+     "resolved": 7,
+     "swagger": 9,
+     "goofy": 2
+    },
+    "combat": "tactical",
+    "peak": false
+   },
+   {
+    "case": "orv-gigantomachia",
+    "chapter": 320,
+    "anchor": "p0",
+    "kind": "chapter_start",
+    "now": "war of giants",
+    "axes": {
+     "intensity": 9,
+     "darkness": 6,
+     "resolved": 4,
+     "swagger": 4,
+     "goofy": 0
+    },
+    "combat": "brawl",
+    "peak": true
+   }
+  ]
+ },
+ "pins": {
+  "orv:320:p0": "4MQTGzbshha9sVlI0DJeK1"
+ }
+}

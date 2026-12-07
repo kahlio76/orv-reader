@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TrackTags",
+  "type": "object",
+  "required": ["spotify_id", "name", "artists", "axes", "confidence", "sources"],
+  "properties": {
+    "spotify_id": { "type": "string" },
+    "name": { "type": "string" },
+    "artists": { "type": "array", "items": { "type": "string" } },
+    "album": { "type": "string" },
+    "in_library": { "type": "boolean" },
+    "recent_play_count": { "type": "integer", "minimum": 0 },
+    "axes": {
+      "type": "object",
+      "properties": {
+        "intensity": { "type": "number", "minimum": 0, "maximum": 10 },
+        "darkness": { "type": "number", "minimum": 0, "maximum": 10 },
+        "resolved": { "type": "number", "minimum": 0, "maximum": 10 },
+        "swagger": { "type": "number", "minimum": 0, "maximum": 10 },
+        "goofy": { "type": "number", "minimum": 0, "maximum": 10 }
+      },
+      "required": ["intensity", "darkness", "resolved", "swagger", "goofy"]
+    },
+    "function": { "enum": ["battle", "story", "other"] },
+    "has_vocals": { "type": "boolean" },
+    "lyric_theme": { "type": "string" },
+    "confidence": { "enum": ["user", "heard", "crowd", "guessed"] },
+    "sources": {
+      "type": "array",
+      "items": { "enum": ["user", "essentia", "clap", "lastfm", "ost_search", "acousticbrainz", "llm_guess"] }
+    },
+    "baggage_learned": { "type": "boolean", "description": "set from skips" }
+  }
+}

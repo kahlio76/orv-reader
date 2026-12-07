@@ -33,9 +33,15 @@ hand-added names. To add or drop names, edit `SEEDS` / `EXCLUDE` in `build/extra
 
     python3 -I build/extract_entities.py
 
+## Soundtrack
+
+Optional music that fits the scene while you read, played through Spotify. A small terminal-style card shows
+the mood and the song at each chapter start and at big mood shifts. Setup and details: `soundtrack/README.md`.
+
 ## Files
 
 - `server.py` server and Claude calls
-- `app/` the reader (index.html, style.css, app.js)
+- `app/` the reader (index.html, style.css, app.js, soundtrack.js, soundtrack.css)
+- `soundtrack/` scene cues, song tagging, the matcher and Spotify playback
 - `data/` one JSON file per chapter plus index.json
 - `state/` your position, cache, phone token

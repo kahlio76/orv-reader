@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Feedback",
+  "type": "object",
+  "required": ["type", "spotify_id"],
+  "properties": {
+    "type": { "enum": ["wrong_vibe", "tag_correction", "pin", "skip"] },
+    "spotify_id": { "type": "string" },
+    "cue_anchor": { "type": "string" },
+    "axis": { "type": "string", "description": "which axis felt off, for wrong_vibe" },
+    "correction": { "type": "object", "description": "axis overrides for tag_correction" },
+    "note": { "type": "string" }
+  }
+}
